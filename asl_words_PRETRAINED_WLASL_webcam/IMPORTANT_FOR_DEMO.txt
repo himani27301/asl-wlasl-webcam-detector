@@ -1,0 +1,8 @@
+Use this explanation:
+
+This version uses a pretrained word-level American Sign Language recognition model trained on the WLASL dataset.
+It is not alphabet detection. It recognizes ASL words from a motion sequence captured through webcam.
+The model observes body and hand keypoints across 50 frames and predicts the closest ASL word.
+
+If accuracy is unstable:
+Because this is a pretrained research model adapted to webcam, real accuracy depends on camera angle, distance, lighting, signer style, and whether the sign exists in the WLASL vocabulary.
